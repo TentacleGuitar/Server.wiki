@@ -29,6 +29,8 @@
 
 成功返回"OK"并且StatusCode为200。其他情况就是失败。
 
+--------
+
 /GetInstrument
 
 获取伴奏音乐
